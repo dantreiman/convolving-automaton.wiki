@@ -45,7 +45,7 @@ The first three parameters here define the neighborhood kernels.
 
 ![Kernels](https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Kernels.png)
 
-The remaining parameters control the transition function.  The plot below shows the transition function for SmoothLifeL (an example which produces many structures and gliders).
+The remaining parameters control the transition function.  The plot below shows the values of an example transition function over all possible values of m and n.
 
 ![Transition function density plot](https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/TransitionFunction.png)
 
