@@ -18,7 +18,7 @@ We can write the Game of Life update rule as a function S(n,m) such that:
     S(n,m) = 1 ; m = 1, 1 < n < 4
     S(n,m) = 1 ; m = 1, n = 3
 
-
+<img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Ring.png">
 
 [Generalization of Conway's "Game of Life" to a continuous domain - SmoothLife](http://arxiv.org/abs/1111.1567).
 
