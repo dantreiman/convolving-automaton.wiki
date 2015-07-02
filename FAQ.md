@@ -11,15 +11,34 @@ Lets start with Conway's game of life.  We'll begin by defining the 'inner neigh
     m = M
     n = ΣN.
 
-We can write the Game of Life update rule as a function S(n,m) such that:
+We can write the Game of Life update rule as a function L(n,m) such that:
 
-    S(n,m) = 0 ; n < 2
-    S(n,m) = 0 ; n > 3
-    S(n,m) = 1 ; m = 1, 1 < n < 4
-    S(n,m) = 1 ; m = 1, n = 3
+    L(n,m) = 0 ; n < 2
+    L(n,m) = 0 ; n > 3
+    L(n,m) = 1 ; m = 1, 1 < n < 4
+    L(n,m) = 1 ; m = 1, n = 3
 
 <img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Ring.png">
+Smoothlife uses a circular neighborhood over a field of continuous values.  The 'inner neighborhood' becomes a circle, and the 'outer neighborhood' becomes a ring.  The neighborhoods can now be any size, so we'll also introduce normalization constants αm and αn to keep n and m in the range of [0, 1].
 
-[Generalization of Conway's "Game of Life" to a continuous domain - SmoothLife](http://arxiv.org/abs/1111.1567).
+    inner_sum = The area of the inner circle
+    outer_sum = The area of the outer ring
+    
+    m = ΣM / inner_sum
+    n = ΣN / outer_sum
 
-#### 2.  What are the parameters? (b1, b2, d1, d2, etc...)
+Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  There are many possible options for this function with widely different results, and this is an open space for exploration.
+
+#### 2.  What are the parameters? (b1, b2, d1, d2, αn, αm)
+
+<img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Kernels.png">
+
+    float inner_radius;
+    float outer_radius;
+    float border;
+    float b1, b2;
+    float d1, d2;
+    float alphan;
+    float alpham;
+    float dt;
+
