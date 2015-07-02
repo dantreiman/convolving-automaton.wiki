@@ -33,7 +33,7 @@ Smoothlife uses a circular neighborhood over a field of continuous values.  The 
     m = ΣM / inner_sum
     n = ΣN / outer_sum
 
-Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  There are many possible options for this function with widely different results, and this is an open space for exploration.
+Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  There are many possible options for this function which yield widely different results, this is an open space for exploration.
 
 #### 2.  What are the parameters?
 
