@@ -1,9 +1,13 @@
 ## Welcome to the convolving-automaton FAQ!
 
+#### 0.  Table of Contents
+
+1. [What is SmoothLife?](####1.--What-is-SmoothLife?)
+2. [What are the parameters?](####2.--What-are-the-parameters?)
 
 #### 1.  What is SmoothLife?
 
-Chances are you've seen [Conway's Game of Life](http://www.conwaylife.com/wiki/Game_of_Life).  SmoothLife is one way to generalize conway's game of life to a continuous domain.
+Chances are you've seen [Conway's Game of Life](http://www.conwaylife.com/wiki/Game_of_Life).  SmoothLife is an attempt to generalize Conway's game of life to a continuous domain.
 
 <img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Moore.png">
 Lets start with Conway's game of life.  We'll begin by defining the 'inner neighborhood' M, and the 'outer neighborhood' N.  Next, let's define
@@ -29,7 +33,7 @@ Smoothlife uses a circular neighborhood over a field of continuous values.  The 
 
 Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  There are many possible options for this function with widely different results, and this is an open space for exploration.
 
-#### 2.  What are the parameters? (b1, b2, d1, d2, αn, αm)
+#### 2.  What are the parameters?
 
 <img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/Kernels.png">
 
