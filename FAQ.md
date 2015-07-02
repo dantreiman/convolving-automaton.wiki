@@ -39,11 +39,9 @@ Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  
 
 The first three parameters here define the neighborhood kernels.
 
-    float inner_radius;  // Defines the radius of the inner neighborhood M.
-    float outer_radius;  // Defines the radius of the outer neighborhood N.
+    float inner_radius;  // radius of the inner neighborhood M.
+    float outer_radius;  // radius of the outer neighborhood N.
     float border;        // Border width for anti-aliasing (typically 1)
-
-
 
 The remaining parameters control the transition function.  The plot below shows the transition function for SmoothLifeL (a variant of SmoothLife which produces interested structures and gliders)
 
@@ -53,5 +51,5 @@ The remaining parameters control the transition function.  The plot below shows 
     float d1, d2;  // The 'death' interval
     float alphan;  // Smoothing width in the direction of the n axis.
     float alpham;  // Smoothing width in the direction of the m axis.
-    float dt;      // The timestep
+    float dt;      // timestep per iteration
 
