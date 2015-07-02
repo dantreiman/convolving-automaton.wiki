@@ -42,3 +42,4 @@ Our update rule will be a continuous function S(n,m) : [0,1] x [0,1] -> [0,1].  
     float alpham;
     float dt;
 
+<img align="right" src="https://raw.githubusercontent.com/dantreiman/convolving-automaton/master/docs/images/TransitionFunction.png">
