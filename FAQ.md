@@ -2,8 +2,8 @@
 
 #### 0.  Table of Contents
 
-1. [What is SmoothLife?](####1.--What-is-SmoothLife?)
-2. [What are the parameters?](####2.--What-are-the-parameters?)
+1. [What is SmoothLife?](#1--what-is-smoothlife)
+2. [What are the parameters?](#2--what-are-the-parameters)
 
 #### 1.  What is SmoothLife?
 
